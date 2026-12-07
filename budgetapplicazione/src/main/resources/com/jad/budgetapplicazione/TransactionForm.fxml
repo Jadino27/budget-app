@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.jad.budgetapplicazione.controller.TransactionFormController">
+   <children>
+      <VBox layoutX="60.0" layoutY="14.0" prefHeight="340.0" prefWidth="397.0">
+         <children>
+            <TextField fx:id="descriptionTextField" promptText="Inserisci descrizione" />
+            <TextField fx:id="amountTextField" promptText="Inserisci importo" />
+            <TextField fx:id="dateTextField" promptText="Inserisci data" />
+            <Button fx:id="saveButton" mnemonicParsing="false" onAction="#handleSaveAction" text="Salva" />
+            <Button fx:id="cancelButton" mnemonicParsing="false" onAction="#handleCancelAction" text="Cancella" textFill="#c91c1c" />
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>
